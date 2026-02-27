@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Fruit Selector | AI Identification</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="loading-screen">
+        <div class="spinner"></div>
+        <p class="loading-text">Initializing AI Model...</p>
+    </div>
+
+    <div id="app-container">
+        <div id="viewport">
+            <div id="webcam-container"></div>
+        </div>
+
+        <div class="overlay">
+            <div class="header">
+                <h1>Fruit Selector AI</h1>
+            </div>
+
+            <div class="scan-frame"></div>
+
+            <div class="results-panel" id="results-panel" style="display: none;">
+                <div class="top-result" id="top-result">
+                    <span class="fruit-name">Scanning...</span>
+                    <span class="prob">Waiting for detection</span>
+                </div>
+                <div id="label-container"></div>
+            </div>
+
+            <div class="controls">
+                <button type="button" id="start-btn">Identify Fruit</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@latest/dist/tf.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@teachablemachine/image@latest/dist/teachablemachine-image.min.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
